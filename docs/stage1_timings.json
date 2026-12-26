@@ -1,0 +1,74 @@
+[
+  {
+    "shot": 1,
+    "frame": 148,
+    "res": "1920x804",
+    "samples": 96,
+    "render_sec": 195.67,
+    "build_sec": 2.2,
+    "path": "/home/antigravity/karthikv-1/primary-ignition-blender/renders/stage1/stills/shot_01_f0148.png"
+  },
+  {
+    "shot": 2,
+    "frame": 152,
+    "res": "1920x804",
+    "samples": 96,
+    "render_sec": 102.279,
+    "build_sec": 2.76,
+    "path": "/home/antigravity/karthikv-1/primary-ignition-blender/renders/stage1/stills/shot_02_f0152.png"
+  },
+  {
+    "shot": 3,
+    "frame": 198,
+    "res": "1920x804",
+    "samples": 96,
+    "render_sec": 340.75,
+    "build_sec": 2.684,
+    "path": "/home/antigravity/karthikv-1/primary-ignition-blender/renders/stage1/stills/shot_03_f0198.png"
+  },
+  {
+    "shot": 4,
+    "frame": 236,
+    "res": "1920x804",
+    "samples": 96,
+    "render_sec": 88.1,
+    "build_sec": 2.769,
+    "path": "/home/antigravity/karthikv-1/primary-ignition-blender/renders/stage1/stills/shot_04_f0236.png"
+  },
+  {
+    "shot": 5,
+    "frame": 144,
+    "res": "1920x804",
+    "samples": 96,
+    "render_sec": 181.301,
+    "build_sec": 2.118,
+    "path": "/home/antigravity/karthikv-1/primary-ignition-blender/renders/stage1/stills/shot_05_f0144.png"
+  },
+  {
+    "shot": 6,
+    "frame": 108,
+    "res": "1920x804",
+    "samples": 96,
+    "render_sec": 139.681,
+    "build_sec": 0.608,
+    "path": "/home/antigravity/karthikv-1/primary-ignition-blender/renders/stage1/stills/shot_06_f0108.png"
+  },
+  {
+    "shot": 7,
+    "frame": 126,
+    "res": "1920x804",
+    "samples": 96,
+    "render_sec": 283.895,
+    "build_sec": 0.522,
+    "path": "/home/antigravity/karthikv-1/primary-ignition-blender/renders/stage1/stills/shot_07_f0126.png"
+  },
+  {
+    "shot": 8,
+    "frame": 140,
+    "res": "1920x804",
+    "samples": 96,
+    "render_sec": 179.6,
+    "build_sec": 2.474,
+    "path": "/home/antigravity/karthikv-1/primary-ignition-blender/renders/stage1/stills/shot_08_f0140.png"
+  }
+]
